@@ -112,7 +112,4 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 
 ## RESULT
 
-<img width="995" height="812" alt="image" src="https://github.com/user-attachments/assets/b46a49ce-2d7e-42a1-8400-38755722b50e" />
-
-
 Thus, the Zener diode was used as a voltage regulator, and its line regulation and load regulation characteristics were obtained.
