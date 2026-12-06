@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** |KAVIBHARATHI C | **Reg. No.:** |26019002 |
+| **Name:** |RAGUL B| **Reg. No.:** |212225240112 |
 |---|---|---|---|
-| **Date:** |13-11-2026 | **Batch / Section:** |2026-AIDS |
+
 
 ---
 
